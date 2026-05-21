@@ -1,0 +1,218 @@
+/* Configurações Globais do Protótipo */
+.vapor-layout {
+  background-color: #1b2838;
+  background-image: linear-gradient(to bottom, #1b2838, #171a21);
+  color: #c7d5e0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.vapor-header {
+  background-color: #171a21;
+  padding: 15px 10%;
+  border-bottom: 1px solid rgba(42, 71, 94, 0.4);
+  display: flex;
+  alignItems: center;
+  justify-content: space-between;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icone {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(#101822, #2a475e);
+  border: 1px solid #66c0f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #66c0f4;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.logo-texto {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* Área de Conteúdo */
+.vapor-main {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Formulário de Cadastro */
+.card-cadastro {
+  width: 100%;
+  max-width: 400px;
+  background-color: rgba(24, 32, 44, 0.85);
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid rgba(42, 71, 94, 0.5);
+  box-sizing: border-box;
+}
+
+.card-cadastro h2 {
+  color: white;
+  margin: 0 0 5px 0;
+  font-weight: 300;
+  font-size: 28px;
+}
+
+.subtitulo {
+  color: #8f98a0;
+  font-size: 14px;
+  margin: 0 0 25px 0;
+}
+
+.label-input {
+  display: block;
+  color: #66c0f4;
+  font-size: 11px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.input-steam {
+  width: 100%;
+  background-color: #10141d;
+  border: 1px solid #2a475e;
+  border-radius: 4px;
+  padding: 12px;
+  color: white;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.input-steam:focus {
+  outline: none;
+  border-color: #66c0f4;
+}
+
+.btn-principal {
+  width: 100%;
+  background-image: linear-gradient(to right, #47bfff, #1a7bcb);
+  border: none;
+  border-radius: 4px;
+  padding: 14px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+  transition: opacity 0.2s;
+}
+
+.btn-principal:hover {
+  opacity: 0.9px;
+}
+
+/* Grid da Galeria de Jogos */
+.container-galeria {
+  width: 100%;
+  max-width: 1100px;
+}
+
+.grid-jogos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card-jogo {
+  background-color: #16202d;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.card-jogo:hover {
+  border-color: #66c0f4;
+  transform: translateY(-2px);
+}
+
+.jogo-img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.jogo-detalhes {
+  padding: 15px;
+}
+
+.jogo-titulo {
+  color: white;
+  margin: 0 0 5px 0;
+  font-size: 16px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.jogo-categoria {
+  color: #567086;
+  font-size: 12px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.jogo-compra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.jogo-preco {
+  color: #b8cedf;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.btn-jogo {
+  background-color: #4c6b22;
+  color: #b5dc14;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 2px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.btn-voltar {
+  background: none;
+  border: none;
+  color: #66c0f4;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+/* Footer */
+.vapor-footer {
+  background-color: #171a21;
+  padding: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: #5a646c;
+  border-top: 1px solid rgba(42, 71, 94, 0.1);
+}
